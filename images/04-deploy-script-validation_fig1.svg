@@ -1,0 +1,15 @@
+<svg viewBox="0 0 720 128" xmlns="http://www.w3.org/2000/svg" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif"><rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a8190"/></marker></defs>
+  <g font-size="9.6" text-anchor="middle">
+    <rect x="2" y="8" width="104" height="50" rx="6" fill="#f7f8fa" stroke="#e3e6eb"/><text x="54" y="29" font-weight="700">업데이트 요청</text><text x="54" y="45" font-size="8.4" fill="#4b5260">listener 예약 등록</text>
+    <rect x="122" y="8" width="104" height="50" rx="6" fill="#fdf1f3" stroke="#f3c6cf"/><text x="174" y="29" font-weight="700">Git 통신·pull</text><text x="174" y="45" font-size="8.4" fill="#4b5260">인증 필요 ①</text>
+    <rect x="242" y="8" width="104" height="50" rx="6" fill="#f7f8fa" stroke="#e3e6eb"/><text x="294" y="29" font-weight="700">버전 조회</text><text x="294" y="45" font-size="8.4" fill="#4b5260">모듈별 이미지 태그</text>
+    <rect x="362" y="8" width="104" height="50" rx="6" fill="#fdf1f3" stroke="#f3c6cf"/><text x="414" y="29" font-weight="700">yml 치환·push</text><text x="414" y="45" font-size="8.4" fill="#4b5260">작업 폴더 전체 add</text>
+    <rect x="482" y="8" width="104" height="50" rx="6" fill="#fdf1f3" stroke="#f3c6cf"/><text x="534" y="29" font-weight="700">ArgoCD sync</text><text x="534" y="45" font-size="8.4" fill="#4b5260">인증 필요 ②</text>
+    <rect x="602" y="8" width="114" height="50" rx="6" fill="#eef4ff" stroke="#c9d9ff"/><text x="659" y="29" font-weight="700">이미지 pull·기동</text><text x="659" y="45" font-size="8.4" fill="#4b5260">레지스트리 인증 ③</text>
+  </g>
+  <g stroke="#7a8190" stroke-width="1.2"><line x1="106" y1="33" x2="120" y2="33" marker-end="url(#a)"/><line x1="226" y1="33" x2="240" y2="33" marker-end="url(#a)"/><line x1="346" y1="33" x2="360" y2="33" marker-end="url(#a)"/><line x1="466" y1="33" x2="480" y2="33" marker-end="url(#a)"/><line x1="586" y1="33" x2="600" y2="33" marker-end="url(#a)"/></g>
+  <rect x="122" y="76" width="594" height="42" rx="6" fill="#fff" stroke="#c8ccd3" stroke-dasharray="4 3"/>
+  <text x="419" y="94" font-size="9.4" text-anchor="middle" font-weight="700" fill="#c8102e">예전 계정 정보가 남아 있던 곳 = 업데이트가 실패하는 지점</text>
+  <text x="419" y="110" font-size="8.6" text-anchor="middle" fill="#4b5260">① patch 설정(ConfigMap)의 평문 비밀번호 · Git 원격 주소   ② ArgoCD 비밀번호   ③ 이미지 pull Secret(regcred)</text>
+</svg>
